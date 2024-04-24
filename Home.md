@@ -7,6 +7,6 @@ Join us as we explore the vast expanse of the internet and uncover its hidden tr
 
 Feel free to explore our website and discover more!
 
-## Contact Us
+### Contact Us
 
 If you have any questions or suggestions, feel free to contact us at [fzr@navjotsinghprince.com](mailto:fzr@navjotsinghprince.com).
