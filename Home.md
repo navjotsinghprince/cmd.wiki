@@ -5,7 +5,7 @@ Our carefully curated collection of websites covers a wide range of topics, from
 Join us as we explore the vast expanse of the internet and uncover its hidden treasures together. Let's embark on an adventure of discovery, one link at a time.
 
 
-Feel free to explore our website and discover more!
+Feel free to explore new websites and discover more!
 
 ### Contact Us
 
