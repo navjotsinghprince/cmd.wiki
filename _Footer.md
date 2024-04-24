@@ -1,1 +1,1 @@
-<img src="https://navjotsinghprince.com/img/signature-black.png" alt="Navjot Singh" height="55">
+<img src="https://navjotsinghprince.com/img/signature-black.png" alt="Navjot Singh" height="45">
